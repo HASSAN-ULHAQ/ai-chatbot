@@ -4,6 +4,8 @@
    ============================================================ */
 
 'use strict';
+
+/* Hide-then-animate styles apply only when this script is running */
 document.documentElement.classList.add('js');
 
 /* ── HEADER SCROLL BEHAVIOR ────────────────────────────────── */
